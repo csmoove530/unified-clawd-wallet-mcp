@@ -168,7 +168,7 @@ type AuditAction =
 
 ```bash
 CLAWD_BACKEND_URL=https://clawd-domain-backend-production.up.railway.app
-CLAWD_TAP_REGISTRY=https://tap-registry.visa.com/v1
+CLAWD_TAP_REGISTRY=<your-tap-registry-url>
 CLAWD_TAP_MOCK_MODE=true
 CLAWD_TREASURY_PRIVATE_KEY=0x...  # For referral payouts
 

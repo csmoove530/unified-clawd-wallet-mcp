@@ -19,7 +19,7 @@ import type {
 import { TAPKeychain } from './keychain.js';
 import { TAPCredentialManager } from './credentials.js';
 
-const DEFAULT_REGISTRY_URL = process.env.CLAWD_TAP_REGISTRY || 'https://tap-registry.visa.com/v1';
+const DEFAULT_REGISTRY_URL = process.env.CLAWD_TAP_REGISTRY || 'https://tap-registry.example.com/v1';
 const CHAIN_ID = 8453; // Base mainnet
 
 // Mock mode: enable for demos without a real registry
