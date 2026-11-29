@@ -1,3 +1,5 @@
+> Personal side project. Not affiliated with, endorsed by, or representing Visa.
+
 # CLAWD Wallet
 
 **C**laude's **L**ightweight **A**utonomous **W**allet for **D**evelopers
@@ -394,7 +396,7 @@ You: "Show my Canton transactions"
 CLAWD_BACKEND_URL=https://clawd-domain-backend-production.up.railway.app
 
 # TAP configuration
-CLAWD_TAP_REGISTRY=https://tap-registry.visa.com/v1  # Production
+CLAWD_TAP_REGISTRY=<your-tap-registry-url>  # Production
 CLAWD_TAP_MOCK_MODE=true                              # Demo mode (no real registry)
 
 # Referral system (operators only)

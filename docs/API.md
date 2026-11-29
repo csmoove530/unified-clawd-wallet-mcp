@@ -265,7 +265,7 @@ Register this wallet as a TAP agent with the registry.
   "success": true,
   "status": "registered",
   "agentId": "agent_abc123def456",
-  "verificationUrl": "https://tap-registry.visa.com/verify/agent_abc123def456",
+  "verificationUrl": "https://tap-registry.example.com/verify/agent_abc123def456",
   "mockMode": true,
   "message": "[DEMO MODE] Agent registered as \"My AI Assistant\". Use tap_verify_identity to complete verification."
 }
@@ -337,7 +337,7 @@ No parameters required.
   "identityLevel": "kyc",
   "reputationScore": 75.0,
   "attestationExpires": "2025-01-15T00:00:00Z",
-  "registryUrl": "https://tap-registry.visa.com/v1",
+  "registryUrl": "https://tap-registry.example.com/v1",
   "mockMode": false
 }
 ```
